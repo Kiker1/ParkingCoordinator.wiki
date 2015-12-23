@@ -212,13 +212,23 @@ image::https://github.com/Kiker1/ParkingCoordinator/blob/master/EJB/Docs/Documen
 
 Для тестирования основных компонентов EJB использованы Unit тесты. Тестирование Графического интерфейса проводилось вручную. 
 
+### Окно логина:
+
 image::https://github.com/Kiker1/ParkingCoordinator/blob/master/EJB/Docs/testing/login.PNG[Login]
+
+### Главная страница:
 
 image::https://github.com/Kiker1/ParkingCoordinator/blob/master/EJB/Docs/testing/home.PNG[Home]
 
+### Страница просмотра состояний парковок:
+
 image::https://github.com/Kiker1/ParkingCoordinator/blob/master/EJB/Docs/testing/parkings.PNG[All parkings]
 
+### Страница создания заявки для водителя:
+
 image::https://github.com/Kiker1/ParkingCoordinator/blob/master/EJB/Docs/testing/driverReq.PNG[Driver request]
+
+### Страница создания заявки для пассажира:
 
 image::https://github.com/Kiker1/ParkingCoordinator/blob/master/EJB/Docs/testing/passReq.PNG[Passenger request]
 
