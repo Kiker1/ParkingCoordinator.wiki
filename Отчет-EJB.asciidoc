@@ -189,3 +189,18 @@
 
 # Диаграмма классов
 
+## Beans
+
+image::https://github.com/Kiker1/ParkingCoordinator/blob/master/EJB/Docs/Document%201.png[Beans]
+
+## Entities
+
+image::https://github.com/Kiker1/ParkingCoordinator/blob/master/EJB/Docs/Document%202.png[Entities]
+
+## Facades
+
+image::https://github.com/Kiker1/ParkingCoordinator/blob/master/EJB/Docs/Document%203.png[Facades]
+
+## Utils
+
+image::https://github.com/Kiker1/ParkingCoordinator/blob/master/EJB/Docs/Document%204.png[Utils]
