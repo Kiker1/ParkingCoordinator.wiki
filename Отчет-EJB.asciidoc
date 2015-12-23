@@ -214,7 +214,7 @@ image::https://github.com/Kiker1/ParkingCoordinator/blob/master/EJB/Docs/Documen
 
 # Развертывание
 
-Для развертывания приложения на galssfish сервере, необходимо:
+Для развертывания приложения на glassfish сервере, необходимо:
 
 * Создать пул подключений для базы данных с именем connectionPull.
 * Создать подключение к mysql базе данных с именем myDatasource.
